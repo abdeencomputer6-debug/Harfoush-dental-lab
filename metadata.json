@@ -1,0 +1,6 @@
+{
+  "name": "Harfoush Dental Lab",
+  "description": "Mobile-First digital dental laboratory website featuring premium zirconia, E-max, and implant restorations with high-tech dark cyan aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
